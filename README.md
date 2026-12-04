@@ -1,5 +1,8 @@
 # Video Slide Detection
 
+[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/downloads/)
+[![License](https://img.shields.io/github/license/partrita/Automated-Slide-Capture.svg)](https://github.com/partrita/Automated-Slide-Capture/blob/main/LICENSE)
+
 Automatically detect and extract slides from conference videos using Python.
 
 ## Features
